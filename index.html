@@ -1,4 +1,4 @@
-د<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
@@ -15,7 +15,6 @@
         }
 
         body {
-            /* خلفية كحلي داكن مع لمسات بنفسجية */
             background-color: #080b14;
             background-image: 
                 radial-gradient(circle at 50% 0%, rgba(138, 43, 226, 0.15) 0%, transparent 60%),
@@ -32,7 +31,6 @@
         .container {
             width: 100%;
             max-width: 500px;
-            /* تصميم زجاجي أنيق */
             background: rgba(15, 18, 30, 0.75);
             border-radius: 32px;
             border: 1px solid rgba(255, 105, 180, 0.25);
@@ -47,17 +45,16 @@
             position: relative;
         }
 
-        /* قسم الصورة الاحترافي (مربع/مستطيل بزوايا ناعمة) */
+        /* قسم الصورة */
         .image-section {
             width: 100%;
-            padding: 35px 30px 20px;
+            padding: 35px 25px 20px;
             display: flex;
             justify-content: center;
             align-items: center;
             position: relative;
         }
 
-        /* توهج وردي/بنفسجي خلف الصورة */
         .image-section::before {
             content: '';
             position: absolute;
@@ -73,16 +70,16 @@
             opacity: 0.3;
         }
 
+        /* التعديل هنا: الصورة تظهر كاملة وبدون قص */
         .bot-image {
             width: 100%;
-            max-width: 320px;
-            height: auto;
-            aspect-ratio: 1 / 1; /* يخلي الصورة مربعة مثالية */
-            object-fit: cover; 
-            border-radius: 24px; /* زوايا ناعمة واحترافية */
+            max-width: 100%; /* تاخد كامل مساحة الحاوية */
+            height: auto;    /* الطول يتحدد تلقائياً حسب الصورة */
+            object-fit: contain; /* هذا السطر يمنع قص الصورة نهائياً */
+            border-radius: 20px;
             position: relative;
             z-index: 1;
-            border: 2px solid rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.15);
             box-shadow: 0 15px 35px rgba(0,0,0,0.6);
             background: #000;
         }
@@ -140,7 +137,7 @@
             100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 105, 180, 0); }
         }
 
-        /* شبكة الميزات (اثنين باثنين) */
+        /* شبكة الميزات */
         .features {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -168,7 +165,6 @@
             transform: translateY(-4px);
         }
 
-        /* الميزة العريضة (سحب فوري) */
         .feature-item.full-width {
             grid-column: span 2;
             flex-direction: row;
@@ -190,7 +186,7 @@
             line-height: 1.3;
         }
 
-        /* الزر الرئيسي الفخم */
+        /* الزر الرئيسي */
         .main-btn {
             display: block;
             width: 100%;
@@ -249,7 +245,6 @@
 
             <!-- الميزات -->
             <div class="features">
-                <!-- الصف الأول -->
                 <div class="feature-item">
                     <span class="icon">🎁</span>
                     <span class="text">بونص ترحيبي</span>
@@ -259,7 +254,6 @@
                     <span class="text">هدايا وعروض ونقاط يومية</span>
                 </div>
                 
-                <!-- الصف الثاني -->
                 <div class="feature-item">
                     <span class="icon">🛡️</span>
                     <span class="text">دعم 24/7</span>
@@ -269,7 +263,6 @@
                     <span class="text">شحن Auto</span>
                 </div>
                 
-                <!-- الصف الثالث (بالوسط) -->
                 <div class="feature-item full-width">
                     <span class="icon">💸</span>
                     <span class="text">سحب فوري</span>
