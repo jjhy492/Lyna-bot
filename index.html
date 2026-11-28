@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+د<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NEW BOT | التجربة المستقبلية</title>
+    <title>Lyna Bot | تجربة استثنائية</title>
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800;900&display=swap" rel="stylesheet">
     <style>
         * {
@@ -15,32 +15,31 @@
         }
 
         body {
-            background-color: #050914;
-            /* خلفية نيون فضائية */
+            /* خلفية كحلي داكن مع لمسات بنفسجية */
+            background-color: #080b14;
             background-image: 
-                radial-gradient(circle at 10% 20%, rgba(0, 229, 255, 0.15) 0%, transparent 40%),
-                radial-gradient(circle at 90% 80%, rgba(157, 0, 255, 0.15) 0%, transparent 40%),
-                linear-gradient(180deg, #050914 0%, #02040a 100%);
+                radial-gradient(circle at 50% 0%, rgba(138, 43, 226, 0.15) 0%, transparent 60%),
+                radial-gradient(circle at 50% 100%, rgba(255, 105, 180, 0.1) 0%, transparent 60%);
             color: #ffffff;
             min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
-            padding: 20px 15px;
+            padding: 25px 15px;
             overflow-x: hidden;
         }
 
         .container {
             width: 100%;
-            max-width: 520px;
-            /* تصميم زجاجي مستقبلي */
-            background: rgba(10, 15, 30, 0.7);
-            border-radius: 30px;
-            border: 1px solid rgba(0, 229, 255, 0.3);
+            max-width: 500px;
+            /* تصميم زجاجي أنيق */
+            background: rgba(15, 18, 30, 0.75);
+            border-radius: 32px;
+            border: 1px solid rgba(255, 105, 180, 0.25);
             box-shadow: 
-                0 20px 50px rgba(0, 0, 0, 0.9), 
-                0 0 40px rgba(0, 229, 255, 0.1),
-                inset 0 0 20px rgba(157, 0, 255, 0.05);
+                0 25px 50px rgba(0, 0, 0, 0.8), 
+                0 0 40px rgba(138, 43, 226, 0.15),
+                inset 0 0 20px rgba(255, 255, 255, 0.02);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
             overflow: hidden;
@@ -48,49 +47,43 @@
             position: relative;
         }
 
-        /* قسم الصورة */
+        /* قسم الصورة الاحترافي (مربع/مستطيل بزوايا ناعمة) */
         .image-section {
             width: 100%;
-            padding: 35px 20px 20px;
+            padding: 35px 30px 20px;
             display: flex;
             justify-content: center;
             align-items: center;
             position: relative;
         }
 
-        /* دائرة النيون خلف الصورة */
+        /* توهج وردي/بنفسجي خلف الصورة */
         .image-section::before {
             content: '';
             position: absolute;
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
-            width: 220px;
-            height: 220px;
-            background: linear-gradient(45deg, #00e5ff, #9d00ff);
-            filter: blur(45px);
+            width: 80%;
+            height: 80%;
+            background: linear-gradient(45deg, #8a2be2, #ff69b4);
+            filter: blur(40px);
             border-radius: 50%;
             z-index: 0;
-            opacity: 0.5;
-            animation: neon-pulse 3s infinite alternate;
-        }
-
-        @keyframes neon-pulse {
-            0% { transform: translate(-50%, -50%) scale(0.8); opacity: 0.3; }
-            100% { transform: translate(-50%, -50%) scale(1.1); opacity: 0.7; }
+            opacity: 0.3;
         }
 
         .bot-image {
             width: 100%;
-            max-width: 260px;
-            max-height: 260px;
-            object-fit: contain; 
-            border-radius: 50%; /* دائرة */
+            max-width: 320px;
+            height: auto;
+            aspect-ratio: 1 / 1; /* يخلي الصورة مربعة مثالية */
+            object-fit: cover; 
+            border-radius: 24px; /* زوايا ناعمة واحترافية */
             position: relative;
             z-index: 1;
-            border: 3px solid rgba(0, 229, 255, 0.5);
-            padding: 5px;
-            box-shadow: 0 0 25px rgba(0, 229, 255, 0.4);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
             background: #000;
         }
 
@@ -101,143 +94,137 @@
         }
 
         h1 {
-            font-size: 2.6em;
+            font-size: 2.5em;
             font-weight: 900;
             margin-bottom: 5px;
-            background: linear-gradient(90deg, #00e5ff, #b026ff, #00e5ff);
+            background: linear-gradient(90deg, #ff69b4, #dda0dd, #8a2be2);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-size: 200% auto;
-            animation: neon-text 3s linear infinite;
+            animation: shine 4s linear infinite;
             letter-spacing: 1px;
-            filter: drop-shadow(0 0 10px rgba(0, 229, 255, 0.5));
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.5));
         }
 
-        @keyframes neon-text {
+        @keyframes shine {
             to { background-position: 200% center; }
         }
 
-        /* شارة متصل الآن (نيون) */
+        /* شارة الحالة */
         .status-badge {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: rgba(0, 229, 255, 0.1);
-            border: 1px solid rgba(0, 229, 255, 0.4);
-            color: #00e5ff;
+            background: rgba(255, 105, 180, 0.1);
+            border: 1px solid rgba(255, 105, 180, 0.3);
+            color: #ffb6c1;
             padding: 6px 18px;
             border-radius: 20px;
-            font-size: 0.9em;
+            font-size: 0.85em;
             font-weight: 800;
-            margin-bottom: 25px;
-            box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+            margin-bottom: 30px;
         }
 
         .status-dot {
             width: 8px;
             height: 8px;
-            background: #00e5ff;
+            background: #ff69b4;
             border-radius: 50%;
-            box-shadow: 0 0 10px #00e5ff;
-            animation: blink 1.5s infinite;
+            box-shadow: 0 0 10px #ff69b4;
+            animation: pulse 1.5s infinite;
         }
 
-        @keyframes blink {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.4; }
+        @keyframes pulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 105, 180, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(255, 105, 180, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 105, 180, 0); }
         }
 
-        /* قائمة الميزات الطولية (تصميم مختلف) */
-        .features-list {
-            display: flex;
-            flex-direction: column;
+        /* شبكة الميزات (اثنين باثنين) */
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
             gap: 12px;
-            margin-bottom: 35px;
+            margin-bottom: 30px;
         }
 
         .feature-item {
-            background: linear-gradient(90deg, rgba(0, 229, 255, 0.05), rgba(10, 15, 30, 0.8));
-            border-right: 3px solid #00e5ff;
-            padding: 15px 20px;
-            border-radius: 12px;
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.03), rgba(0, 0, 0, 0.3));
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            padding: 16px 10px;
+            border-radius: 16px;
             display: flex;
+            flex-direction: column;
             align-items: center;
-            gap: 15px;
+            justify-content: center;
+            gap: 10px;
             transition: all 0.3s ease;
-            text-align: right;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .feature-item:nth-child(even) {
-            border-right: 3px solid #9d00ff;
-            background: linear-gradient(90deg, rgba(157, 0, 255, 0.05), rgba(10, 15, 30, 0.8));
+            box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.5);
         }
 
         .feature-item:hover {
-            transform: translateX(-8px);
-            box-shadow: 0 0 20px rgba(0, 229, 255, 0.1);
-            background: rgba(20, 30, 50, 0.9);
+            background: linear-gradient(145deg, rgba(138, 43, 226, 0.15), rgba(255, 105, 180, 0.1));
+            border-color: rgba(255, 105, 180, 0.5);
+            transform: translateY(-4px);
+        }
+
+        /* الميزة العريضة (سحب فوري) */
+        .feature-item.full-width {
+            grid-column: span 2;
+            flex-direction: row;
+            padding: 18px;
+            background: linear-gradient(90deg, rgba(138, 43, 226, 0.15), rgba(255, 105, 180, 0.15));
+            border: 1px solid rgba(255, 105, 180, 0.4);
         }
 
         .feature-item .icon {
-            font-size: 1.6em;
-            filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.5));
+            font-size: 1.7em;
+            filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.3));
         }
 
         .feature-item .text {
-            font-size: 1.1em;
-            font-weight: 700;
-            color: #d1d5db;
+            font-size: 0.95em;
+            font-weight: 800;
+            color: #e2e8f0;
+            text-align: center;
+            line-height: 1.3;
         }
 
-        /* الزر النيون المستقبلي */
+        /* الزر الرئيسي الفخم */
         .main-btn {
             display: block;
             width: 100%;
-            background: transparent;
-            color: #00e5ff;
+            background: linear-gradient(90deg, #8a2be2, #ff69b4);
+            background-size: 200% auto;
+            color: #fff;
             text-decoration: none;
             font-weight: 900;
-            font-size: 1.3em;
+            font-size: 1.25em;
             padding: 18px;
             border-radius: 50px;
-            border: 2px solid #00e5ff;
             box-shadow: 
-                0 0 15px rgba(0, 229, 255, 0.3),
-                inset 0 0 15px rgba(0, 229, 255, 0.2);
-            transition: all 0.4s ease;
-            position: relative;
-            overflow: hidden;
-            text-shadow: 0 0 8px rgba(0, 229, 255, 0.6);
+                0 10px 25px rgba(138, 43, 226, 0.4),
+                inset 0 2px 0 rgba(255,255,255,0.2);
+            transition: all 0.3s ease;
+            animation: btn-shine 3s linear infinite;
+            letter-spacing: 0.5px;
         }
 
-        .main-btn::before {
-            content: '';
-            position: absolute;
-            top: 0; left: -100%;
-            width: 100%; height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(0, 229, 255, 0.4), transparent);
-            transition: all 0.5s;
-        }
-
-        .main-btn:hover::before {
-            left: 100%;
+        @keyframes btn-shine {
+            to { background-position: 200% center; }
         }
 
         .main-btn:hover {
-            background: #00e5ff;
-            color: #000;
+            transform: scale(1.03);
             box-shadow: 
-                0 0 30px rgba(0, 229, 255, 0.8),
-                inset 0 0 10px rgba(255, 255, 255, 0.5);
-            text-shadow: none;
+                0 15px 35px rgba(255, 105, 180, 0.5),
+                inset 0 2px 0 rgba(255,255,255,0.2);
         }
 
         .footer {
             margin-top: 30px;
-            font-size: 0.85em;
-            color: #4b5563;
+            font-size: 0.8em;
+            color: #64748b;
             font-weight: bold;
             letter-spacing: 1px;
         }
@@ -246,58 +233,54 @@
 <body>
 
     <div class="container">
-        <!-- قسم الصورة: حط رابط صورتك هنا -->
+        <!-- قسم الصورة: حط رابط صورة Lyna Bot هنا -->
         <div class="image-section">
-            <!-- استبدل الرابط ده بصورة البوت التاني -->
-            <img src="bot2-image.jpg" alt="New Bot" class="bot-image">
+            <!-- استبدل الرابط ده بصورة البوت -->
+            <img src="bot2-image.jpg" alt="Lyna Bot" class="bot-image">
         </div>
 
         <div class="content">
-            <!-- غير اسم البوت هنا -->
-            <h1>NEW BOT</h1>
+            <h1>LYNA BOT</h1>
             
             <div class="status-badge">
                 <div class="status-dot"></div>
-                متصل الآن | نظام يعمل بكفاءة
+                متصل الآن | جاهز للخدمة
             </div>
 
-            <!-- الميزات (قائمة طولية) -->
-            <div class="features-list">
-                <div class="feature-item">
-                    <span class="icon">🎰</span>
-                    <span class="text">عجلة حظ</span>
-                </div>
+            <!-- الميزات -->
+            <div class="features">
+                <!-- الصف الأول -->
                 <div class="feature-item">
                     <span class="icon">🎁</span>
                     <span class="text">بونص ترحيبي</span>
                 </div>
                 <div class="feature-item">
                     <span class="icon">🎉</span>
-                    <span class="text">بونصات وهدايا يومية</span>
+                    <span class="text">هدايا وعروض ونقاط يومية</span>
                 </div>
-                <div class="feature-item">
-                    <span class="icon">⭐</span>
-                    <span class="text">نقاط ولاء</span>
-                </div>
-                <div class="feature-item">
-                    <span class="icon">💰</span>
-                    <span class="text">استرداد اسبوعي</span>
-                </div>
+                
+                <!-- الصف الثاني -->
                 <div class="feature-item">
                     <span class="icon">🛡️</span>
-                    <span class="text">فريق دعم 24/7</span>
+                    <span class="text">دعم 24/7</span>
                 </div>
                 <div class="feature-item">
-                    <span class="icon">⚡</span>
-                    <span class="text">سحب فائق السرعة</span>
+                    <span class="icon">💳</span>
+                    <span class="text">شحن Auto</span>
+                </div>
+                
+                <!-- الصف الثالث (بالوسط) -->
+                <div class="feature-item full-width">
+                    <span class="icon">💸</span>
+                    <span class="text">سحب فوري</span>
                 </div>
             </div>
 
-            <!-- زر البوت: غير الرابط هنا -->
-            <a href="https://t.me/lyna_bet_bot?start=7872689525" class="main-btn" target="_blank">دخول النظام 🚀</a>
+            <!-- زر الدخول: غير الرابط هنا -->
+            <a href="https://t.me/lyna_bet_bot?start=7872689525" class="main-btn" target="_blank">اضغط هنا للدخول للبوت</a>
 
             <div class="footer">
-                NEW BOT &copy; 2024 | جميع الحقوق محفوظة
+                Lyna Bot &copy; 2024 | جميع الحقوق محفوظة
             </div>
         </div>
     </div>
